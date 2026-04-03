@@ -1,0 +1,8 @@
+{
+  "name": "buddy",
+  "description": "A friendly pair programming companion that collaborates with you, tracks what you're working on, and keeps you motivated throughout your coding session",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}
